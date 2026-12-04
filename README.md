@@ -69,3 +69,15 @@
 -->
 <hr>
 <p align="center">If you like it, do fork 🍴 and star ⭐</p>
+
+
+doc-souhail@kali:~$ whoami
+web developer | learning mobile & python
+
+doc-souhail@kali:~$ cat stack.txt
+Spring Boot · JavaScript · Python (learning)
+
+doc-souhail@kali:~$ ls interests/
+AI  cybersecurity  programming
+
+doc-souhail@kali:~$ _
