@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="600" viewBox="0 0 860 600">
+    <style>
+        text { font-family: 'Courier New', Courier, monospace; font-size: 15px; fill: #c9d1d9; }
+        .g { fill: #00ff41; }
+        .b { fill: #58a6ff; }
+        .d { fill: #8b949e; }
+        .ban { font-size: 14px; fill: #00ff41; white-space: pre; }
+        .l { opacity: 0; animation: show 0.3s forwards; }
+        .l1 { animation-delay: 0.3s; }
+        .l2 { animation-delay: 1.0s; }
+        .l3 { animation-delay: 1.7s; }
+        .l4 { animation-delay: 2.6s; }
+        .l5 { animation-delay: 3.3s; }
+        .l6 { animation-delay: 4.0s; }
+        @keyframes show { to { opacity: 1; } }
+        .cursor { animation: blink 1s steps(1) infinite; fill: #00ff41; }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+
+    <rect x="1" y="1" width="858" height="598" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <path d="M1 13 a12 12 0 0 1 12 -12 h834 a12 12 0 0 1 12 12 v24 h-858 z" fill="#161b22"/>
+    <circle cx="26" cy="19" r="6" fill="#ff5f56"/>
+    <circle cx="48" cy="19" r="6" fill="#ffbd2e"/>
+    <circle cx="70" cy="19" r="6" fill="#27c93f"/>
+    <text x="430" y="24" text-anchor="middle" class="d" style="font-size:13px">doc-souhail@kali: ~</text>
+
+    <g class="l l1">
+        <text x="40" y="80" class="ban" xml:space="preserve"> ____   ___  _   _ _   _    _    ___ _</text>
+        <text x="40" y="98" class="ban" xml:space="preserve">/ ___| / _ \| | | | | | |  / \  |_ _| |</text>
+        <text x="40" y="116" class="ban" xml:space="preserve">\___ \| | | | | | | |_| | / _ \  | || |</text>
+        <text x="40" y="134" class="ban" xml:space="preserve"> ___) | |_| | |_| |  _  |/ ___ \ | || |___</text>
+        <text x="40" y="152" class="ban" xml:space="preserve">|____/ \___/ \___/|_| |_/_/   \_\___|_____|</text>
+    </g>
+
+    <g class="l l2">
+        <text x="40" y="205"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ whoami</text>
+        <text x="40" y="228">Souhail Naji | web developer</text>
+    </g>
+
+    <g class="l l3">
+        <text x="40" y="266"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ cat skills.txt</text>
+        <text x="40" y="289" class="d">languages</text>
+        <text x="180" y="289">Java, JavaScript, Python, PHP</text>
+        <text x="40" y="312" class="d">frameworks</text>
+        <text x="180" y="312">Spring Boot, Angular, Symfony, Vue.js, Tailwind, Bootstrap, REST API</text>
+        <text x="40" y="335" class="d">databases</text>
+        <text x="180" y="335">PostgreSQL, MySQL, MongoDB</text>
+        <text x="40" y="358" class="d">concepts</text>
+        <text x="180" y="358">OOP, MVC, REST architecture, Algorithms</text>
+        <text x="40" y="381" class="d">devops</text>
+        <text x="180" y="381">Git, GitLab, Docker, Maven</text>
+        <text x="40" y="404" class="d">methods</text>
+        <text x="180" y="404">Scrum, Kanban</text>
+    </g>
+
+    <g class="l l4">
+        <text x="40" y="442"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ ls interests/</text>
+        <text x="40" y="465">AI/  cybersecurity/  hacking/  programming/</text>
+    </g>
+
+    <g class="l l5">
+        <text x="40" y="503"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ cat now.txt</text>
+        <text x="40" y="526">learning mobile development + Python</text>
+    </g>
+
+    <g class="l l6">
+        <text x="40" y="564"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ <tspan class="cursor">_</tspan></text>
+    </g>
+</svg>
