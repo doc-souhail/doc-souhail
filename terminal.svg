@@ -42,7 +42,7 @@
         <text x="40" y="289" class="d">languages</text>
         <text x="180" y="289">Java, JavaScript, Python, PHP</text>
         <text x="40" y="312" class="d">frameworks</text>
-        <text x="180" y="312">Spring Boot, Angular, Symfony, Vue.js, Tailwind, Bootstrap, REST API</text>
+        <text x="180" y="312">Spring Boot, Angular, Symfony, Vue.js, Tailwind, Bootstrap, REST API, Fast API</text>
         <text x="40" y="335" class="d">databases</text>
         <text x="180" y="335">PostgreSQL, MySQL, MongoDB</text>
         <text x="40" y="358" class="d">concepts</text>
