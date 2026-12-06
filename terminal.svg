@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="600" viewBox="0 0 860 600">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="600" viewBox="0 0 860 600">
     <style>
         text { font-family: 'Courier New', Courier, monospace; font-size: 15px; fill: #c9d1d9; }
         .g { fill: #00ff41; }
@@ -17,7 +17,7 @@
         @keyframes blink { 50% { opacity: 0; } }
     </style>
 
-    <rect x="1" y="1" width="878" height="598" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <rect x="1" y="1" width="858" height="598" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
     <path d="M1 13 a12 12 0 0 1 12 -12 h834 a12 12 0 0 1 12 12 v24 h-858 z" fill="#161b22"/>
     <circle cx="26" cy="19" r="6" fill="#ff5f56"/>
     <circle cx="48" cy="19" r="6" fill="#ffbd2e"/>
@@ -40,9 +40,9 @@
     <g class="l l3">
         <text x="40" y="266"><tspan class="g">doc-souhail@kali</tspan>:<tspan class="b">~</tspan>$ cat skills.txt</text>
         <text x="40" y="289" class="d">languages</text>
-        <text x="180" y="289">Java, JavaScript, Python, PHP</text>
+        <text x="180" y="289">Java, JavaScript, Python, PHP, Rust</text>
         <text x="40" y="312" class="d">frameworks</text>
-        <text x="180" y="312">Spring Boot, Angular, Symfony, Vue.js, Tailwind, Bootstrap, REST API, Fast API</text>
+        <text x="180" y="312">Spring Boot, Angular, Symfony, Vue.js, Tailwind, Bootstrap, REST API</text>
         <text x="40" y="335" class="d">databases</text>
         <text x="180" y="335">PostgreSQL, MySQL, MongoDB</text>
         <text x="40" y="358" class="d">concepts</text>
